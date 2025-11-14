@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/Users/avisaini/Desktop/hl-newnew/bridge/.venv"
+set -gx VIRTUAL_ENV "/Users/avisaini/Desktop/hl-newnew/bridge/tetra-backend-python/.venv"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH

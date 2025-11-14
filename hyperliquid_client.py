@@ -4,8 +4,8 @@ from typing import Any, Dict, List, Optional
 
 import requests
 
-from .schemas import OrderPayload, OrderSide, OrderType
-from .signer import HyperliquidSigner, remove_trailing_zeros
+from schemas import OrderPayload, OrderSide, OrderType
+from signer import HyperliquidSigner, remove_trailing_zeros
 
 
 INFO_PATH = "/info"

@@ -6,8 +6,8 @@ from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
 from starlette.concurrency import run_in_threadpool
 
-from .hyperliquid_client import HyperliquidClient
-from .schemas import OrderPayload
+from hyperliquid_client import HyperliquidClient
+from schemas import OrderPayload
 import time
 
 
